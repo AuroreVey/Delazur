@@ -33,89 +33,179 @@
         </nav>
     </header>
     <main>
-    <h2 class="serif">Contact</h2>
+        <h2 class="serif">Contact</h2>
 
-    <form class="formulaire-contact">
+        <form class="formulaire-contact">
 
-        <!-- Informations générales -->
-        <fieldset class="informations-generales">
-            <legend>Informations générales</legend>
+            <!-- Informations générales -->
+            <fieldset class="informations-generales">
+                <legend>Informations générales</legend>
 
-            <div>
-                <label for="prenom">Prénom</label>
-                <input type="text" id="prenom" name="prenom"
-                    minlength="2" required>
+                <div>
+                    <label for="prenom">Prénom</label>
+                    <input type="text" id="prenom" name="prenom" minlength="2" pattern="[\p{L}]{2}[\p{L}\s'\-]*"
+                        required>
+                </div>
+
+                <div>
+                    <label for="nom">Nom de famille</label>
+                    <input type="text" id="nom" name="nom" minlength="2" pattern="[\p{L}]{2}[\p{L}\s'\-]*" required>
+                </div>
+
+                <div>
+                    <label for="courriel">Adresse courriel</label>
+                    <input type="email" id="courriel" name="courriel">
+                </div>
+
+                <div>
+                    <label for="naissance">Date de naissance</label>
+                    <input type="date" id="naissance" name="naissance">
+                </div>
+
+                <div>
+                    <label for="age">Et ton âge?</label>
+                    <input type="number" id="age" name="age" min="0" max="99">
+                </div>
+
+                <div>
+                    <label for="telephone">Numéro de téléphone</label>
+                    <input type="tel" id="telephone" name="telephone">
+                </div>
+            </fieldset>
+
+            <!-- Adresse -->
+            <fieldset class="adresse">
+                <legend>Adresse</legend>
+
+                <div>
+                    <label for="numero-civique">Numéro civique</label>
+                    <input type="number" id="numero-civique" name="numero-civique" min="1">
+                </div>
+
+                <div>
+                    <label for="rue">Rue</label>
+                    <input type="text" id="rue" name="rue">
+                </div>
+
+                <div>
+                    <label for="province">Province</label>
+                    <select id="province" name="province">
+                        <option value="">Choisir une province</option>
+                        <option value="quebec">Québec</option>
+                        <option value="ontario">Ontario</option>
+                        <option value="alberta">Alberta</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="pays">Pays</label>
+                    <input type="text" id="pays" name="pays">
+                </div>
+
+                <div>
+                    <label for="code-postal">Code Postal</label>
+                    <input type="text" id="code-postal" name="code-postal"
+                        pattern="[A-Za-z][0-9][A-Za-z] ?[0-9][A-Za-z][0-9]" title="Exemple : H2X 1A4">
+                </div>
+            </fieldset>
+
+            <!-- Autre -->
+            <div class="autre">
+
+                <div>
+                    <label for="couleur">Votre couleur préférée?</label>
+                    <input type="color" id="couleur" name="couleur">
+                </div>
+
+                <div>
+                    <label for="images">Vos images préférées?</label>
+                    <input type="file" id="images" name="images" accept="image/*" multiple>
+                </div>
+
+                <div>
+                    <label for="mois">Votre mois préféré? De quelle année?</label>
+                    <input type="month" id="mois" name="mois">
+                </div>
+
+                <div>
+                    <label for="semaine">Votre semaine préférée de tous les temps?</label>
+                    <input type="week" id="semaine" name="semaine">
+                </div>
+
+                <div>
+                    <label for="site-web">Un site que nous devons découvrir?</label>
+                    <input type="url" id="site-web" name="site-web">
+                </div>
+
+                <div>
+                    <label for="note">Quelle note lui-donnez-vous?</label>
+                    <input type="range" id="note" name="note" min="0" max="10" value="5">
+                </div>
+
+                <div>
+                    <label for="date-show">La date et l'heure du show que tu veux venir voir?</label>
+                    <input type="datetime-local" id="date-show" name="date-show">
+                </div>
+
+                <fieldset class="activites">
+                    <legend>Durant ce show, tu veux...</legend>
+
+                    <div>
+                        <input type="checkbox" id="danser" name="activites" value="danser">
+                        <label for="danser">Danser</label>
+                    </div>
+
+                    <div>
+                        <input type="checkbox" id="groover" name="activites" value="groover">
+                        <label for="groover">Groover</label>
+                    </div>
+
+                    <div>
+                        <input type="checkbox" id="coucher-tard" name="activites" value="coucher-tard">
+                        <label for="coucher-tard">Me coucher tard</label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="membre-prefere">
+                    <legend>Votre membre du groupe préféré?</legend>
+
+                    <div>
+                        <input type="radio" id="alain" name="membre" value="alain">
+                        <label for="alain">Alain Jasmine</label>
+                    </div>
+
+                    <div>
+                        <input type="radio" id="jacques" name="membre" value="jacques">
+                        <label for="jacques">Jacques Danger</label>
+                    </div>
+
+                    <div>
+                        <input type="radio" id="dove" name="membre" value="dove">
+                        <label for="dove">Dove</label>
+                    </div>
+
+                    <div>
+                        <input type="radio" id="dr-homme" name="membre" value="dr-homme">
+                        <label for="dr-homme">Dr Homme</label>
+                    </div>
+                </fieldset>
+
+                <div>
+                    <label for="mot-de-passe">Mot de paaaaaaaaaasse?</label>
+                    <input type="password" id="mot-de-passe" name="mot-de-passe" pattern="Kaput Draconis"
+                        title="Le mot de passe est incorrect" required>
+                </div>
+
+
             </div>
 
-            <div>
-                <label for="nom">Nom de famille</label>
-                <input type="text" id="nom" name="nom"
-                    minlength="2" required>
+            <div class="boutons-formulaire">
+                <button type="reset">Réinitialiser</button>
+                <button type="submit">Soumettre</button>
             </div>
 
-            <div>
-                <label for="courriel">Adresse courriel</label>
-                <input type="email" id="courriel" name="courriel">
-            </div>
-
-            <div>
-                <label for="naissance">Date de naissance</label>
-                <input type="date" id="naissance" name="naissance">
-            </div>
-
-            <div>
-                <label for="age">Et ton âge?</label>
-                <input type="number" id="age" name="age"
-                    min="0" max="99">
-            </div>
-
-            <div>
-                <label for="telephone">Numéro de téléphone</label>
-                <input type="tel" id="telephone" name="telephone">
-            </div>
-        </fieldset>
-
-        <!-- Adresse -->
-<fieldset class="adresse">
-    <legend>Adresse</legend>
-
-    <div>
-        <label for="numero-civique">Numéro civique</label>
-        <input type="number" id="numero-civique"
-            name="numero-civique" min="1">
-    </div>
-
-    <div>
-        <label for="rue">Rue</label>
-        <input type="text" id="rue" name="rue">
-    </div>
-
-    <div>
-        <label for="province">Province</label>
-        <select id="province" name="province">
-            <option value="">Choisir une province</option>
-            <option value="quebec">Québec</option>
-            <option value="ontario">Ontario</option>
-            <option value="alberta">Alberta</option>
-            <option value="autre">Autre</option>
-        </select>
-    </div>
-
-    <div>
-        <label for="pays">Pays</label>
-        <input type="text" id="pays" name="pays">
-    </div>
-
-    <div>
-        <label for="code-postal">Code Postal</label>
-        <input type="text" id="code-postal"
-            name="code-postal"
-            pattern="[A-Za-z][0-9][A-Za-z] ?[0-9][A-Za-z][0-9]"
-            title="Exemple : H2X 1A4">
-    </div>
-</fieldset>
-
-    </form>
+        </form>
     </main>
     <footer>
         <div>
