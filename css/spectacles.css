@@ -1,7 +1,34 @@
+/*header*/
+a[href="./spectacles.html"] {
+    color: #d679a6;
+    border: none;
+}
+
+body {
+    gap: 0;
+}
+
+body > header, main {
+    grid-column: 1 / -1;
+}
+
+body > header > div {
+    margin: 3% 6%;
+}
+
+body > header > nav {
+    padding: 0 6%;
+}
+
+body > header > nav > ul {
+    margin-bottom: 0;
+}
+
 header > nav, main{
     background-color: hsl(0, 0%, 0%);
 }
 
+/*main*/
 .spectacles h2 {
     margin: 50px 0 30px;
     color: #d477a4;
@@ -95,6 +122,7 @@ header > nav, main{
     transform: scale(1.1);
 }
 
+/*infolettre*/
 .infolettre button {
     display: block;
     width: 83%;
@@ -115,6 +143,7 @@ header > nav, main{
     transform: scale(1.1);
 }
 
+/*modale*/
 .fond-modale {
     display: none;
     position: fixed;
@@ -186,49 +215,50 @@ header > nav, main{
     display: none;
 }
 
+/*breakpoint*/
 @media (max-width: 1200px) {
 
     .spectacles h2 {
         font-size: 3rem;
         margin: 30px 0 20px;
-    }
+        }
 
     .liste-spectacles {
         grid-template-columns: 1fr;
         width: 80%;
-    }
+        }
 
     .liste-spectacles li {
         grid-column: 1;
         grid-row: auto;
-    }
+        }
 
     .spectacle > div {
-    min-width: 0;
-}
+        min-width: 0;
+    }
 
-.spectacle h3 {
-    font-size: clamp(1.3rem, 4vw, 1.7rem);
-    overflow-wrap: anywhere;
-}
+    .spectacle h3 {
+        font-size: clamp(1.3rem, 4vw, 1.7rem);
+        overflow-wrap: anywhere;
+    }
 
-.spectacle a {
-    padding: 10px clamp(10px, 2.5vw, 18px);
-    font-size: clamp(0.8rem, 2.5vw, 1rem);
-}
+    .spectacle a {
+        padding: 10px clamp(10px, 2.5vw, 18px);
+        font-size: clamp(0.8rem, 2.5vw, 1rem);
+    }
 
-.spectacle time, .spectacle address {
-    font-size: clamp(1rem, 3vw, 1.5rem);
-    overflow-wrap: anywhere;
-}
+    .spectacle time, .spectacle address {
+        font-size: clamp(1rem, 3vw, 1.5rem);
+        overflow-wrap: anywhere;
+    }
 
     .infolettre button {
         background-color: #d477a4;
         letter-spacing: 2px;
-    }
+        }
 
     .fenetre-modale {
         width: 85%;
         max-width: 450px;
-    }
+        }
 }
