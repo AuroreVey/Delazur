@@ -123,7 +123,7 @@ header > nav, main{
 }
 
 /*infolettre*/
-.infolettre button {
+#ouvrir-modale {
     display: block;
     width: 83%;
     margin: 20px auto;
@@ -137,8 +137,8 @@ header > nav, main{
     cursor: pointer;
 }
 
-.infolettre button:hover,
-.infolettre button:focus {
+#ouvrir-modale:hover,
+#ouvrir-modale:focus {
     background-color: #d477a4;
     transform: scale(1.1);
 }
@@ -252,7 +252,7 @@ header > nav, main{
         overflow-wrap: anywhere;
     }
 
-    .infolettre button {
+    #ouvrir-modale {
         background-color: #d477a4;
         letter-spacing: 2px;
         }
