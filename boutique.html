@@ -15,6 +15,7 @@
         rel="stylesheet">
     <link rel="stylesheet" href="./css/app.css">
     <link rel="stylesheet" href="./css/boutique.css">
+    <script src="./js/boutique.js" defer></script>
 </head>
 
 <body>
@@ -33,11 +34,14 @@
         </nav>
     </header>
 
-    <main>
-        <h1>BOUTIQUE</h1>
+    <main>   
+        <div class="entete-boutique">   
+            <i class="fa-solid fa-cart-shopping panier"></i>
+            <h1>BOUTIQUE</h1>
+        </div> 
         <section class="albums">
             <h2>ALBUMS</h2>
-            <article class="azur-mimosa">
+            <article class="azur-mimosa produit">
                 <div class="albums-visuel">
                     <h3>AZUR MIMOSA</h3> 
                     <img src="./img/album1.png" alt="Pochette de l'album Azur Mimosa">
@@ -45,19 +49,19 @@
                 <div class="choix-albums"> 
                     <div class="cd">
                         <p>CD</p>
-                        <p>20$</p>
+                        <p class="prix">20$</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
                     <div class="vinyle">
                         <p>Vinyle</p>
-                        <p>30$</p>
+                        <p class="prix">30$</p>
                         <button type="button">AJOUTER</button>
                     </div>
                 </div>
             </article>
 
-            <article class="nobody-loves">
+            <article class="nobody-loves produit">
 
                 <div class="albums-visuel">
                     <h3>NOBODY LOVES LIKE I DO</h3> 
@@ -66,13 +70,13 @@
                 <div class="choix-albums"> 
                     <div class="cd">
                         <p>CD</p>
-                        <p>20$</p>
+                        <p class="prix">20$</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
                     <div class="vinyle">
                         <p>Vinyle</p>
-                        <p>30$</p>
+                        <p class="prix">30$</p>
                         <button type="button">AJOUTER</button>
                     </div>
                 </div>
@@ -81,145 +85,145 @@
 
         <section class="chandails">
             <h2>CHANDAILS</h2>
-            <article class="delazur-bleu">
+            <article class="delazur-bleu produit">
                 <div class="chandails-visuel">
                     <h3>DELAZUR - BLEU</h3>
-                    <p>20$</p>
+                    <p class="prix">20$</p>
                     <img src="./img/t-shirt2.png" alt="chandail delazur bleu">
                 </div>
                 <div class="choix_grandeur"> 
-                    <div class="small">
+                    <div class="small choix-produit">
                         <p>S</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
-                    <div class="medium">
+                    <div class="medium choix-produit">
                         <p>M</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
-                    <div class="large">
+                    <div class="large choix-produit">
                         <p>L</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
-                    <div class="x-large">
+                    <div class="x-large choix-produit">
                         <p>XL</p>
                         <button type="button">AJOUTER</button>
                     </div>
                 </div>
             </article>
 
-            <article class="delazur-jaune">
+            <article class="delazur-jaune produit">
                 <div class="chandails-visuel">
                     <h3>DELAZUR - JAUNE</h3>
-                    <p>20$</p>
+                    <p class="prix">20$</p>
                     <img src="./img/t-shirt3.png" alt="chandail delazur jaune">
                 </div>
                 <div class="choix_grandeur"> 
-                    <div class="small">
+                    <div class="small choix-produit">
                         <p>S</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
-                    <div class="medium">
+                    <div class="medium choix-produit">
                         <p>M</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
-                    <div class="large">
+                    <div class="large choix-produit">
                         <p>L</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
-                    <div class="x-large">
+                    <div class="x-large choix-produit">
                         <p>XL</p>
                         <button type="button">AJOUTER</button>
                     </div>
                 </div>
             </article>
 
-            <article class="delazur-rose">
+            <article class="delazur-rose produit">
                 <div class="chandails-visuel">
                     <h3>DELAZUR - ROSE</h3>
-                    <p>20$</p>
+                    <p class="prix">20$</p>
                     <img src="./img/t-shirt4.png" alt="chandail delazur rose">
                 </div>
                 <div class="choix_grandeur"> 
-                    <div class="small">
+                    <div class="small choix-produit">
                         <p>S</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
-                    <div class="medium">
+                    <div class="medium choix-produit">
                         <p>M</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
-                    <div class="large">
+                    <div class="large choix-produit">
                         <p>L</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
-                    <div class="x-large">
+                    <div class="x-large choix-produit">
                         <p>XL</p>
                         <button type="button">AJOUTER</button>
                     </div>
                 </div>
             </article>
 
-            <article class="delazur-simple">
+            <article class="delazur-simple produit">
                 <div class="chandails-visuel">
                     <h3>DELAZUR - SIMPLE</h3>
-                    <p>20$</p>
+                    <p class="prix">20$</p>
                     <img src="./img/t-shirt5.png" alt="chandail delazur simple">
                 </div>
                 <div class="choix_grandeur"> 
-                    <div class="small">
+                    <div class="small choix-produit">
                         <p>S</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
-                    <div class="medium">
+                    <div class="medium choix-produit">
                         <p>M</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
-                    <div class="large">
+                    <div class="large choix-produit">
                         <p>L</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
-                    <div class="x-large">
+                    <div class="x-large choix-produit">
                         <p>XL</p>
                         <button type="button">AJOUTER</button>
                     </div>
                 </div>
             </article>
 
-            <article class="delazur-nobody-loves">
+            <article class="delazur-nobody-loves produit">
                 <div class="chandails-visuel">
                     <h3>NOBODY LOVES LIKE I DO</h3>
-                    <p>20$</p>
+                    <p class="prix">20$</p>
                     <img src="./img/t-shirt1.jpg" alt="chandail delazur simple">
                 </div>
                 <div class="choix_grandeur"> 
-                    <div class="small">
+                    <div class="small choix-produit">
                         <p>S</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
-                    <div class="medium">
+                    <div class="medium choix-produit">
                         <p>M</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
-                    <div class="large">
+                    <div class="large choix-produit">
                         <p>L</p>
                         <button type="button">AJOUTER</button>
                     </div>
 
-                    <div class="x-large">
+                    <div class="x-large choix-produit">
                         <p>XL</p>
                         <button type="button">AJOUTER</button>
                     </div>
