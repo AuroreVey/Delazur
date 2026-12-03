@@ -1,5 +1,3 @@
-
-
 a[href="./boutique.html"] {
     color: #d679a6;
     border: none;
@@ -45,13 +43,100 @@ a[href="./boutique.html"] {
     grid-column: 2;
 }
 
-.panier {
+.icone-panier {
     grid-column: 3;
     justify-self: end;
-    font-size: 20px;
+    position: relative;
+}
+
+.panier {
+    font-size: 30px;
     color: white;
 }
 
+#nombre-articles {
+    display: none;
+    position: absolute;
+    top: 68%;
+    right: -9px;
+    background-color: #d679a6;
+    color: black;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Fenêtre panier */
+    #fenetre-panier {
+        display: none;
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 90%;
+        max-width: 360px;
+        max-height: 80vh;
+        overflow-y: auto ;
+        background-color: white;
+        color: black;
+        padding: 30px;
+        z-index: 1000;
+        box-sizing: border-box;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 4);
+    }
+
+    #fenetre-panier h2 {
+        color: black;
+        font-size: 19px;
+        padding: 15px 0;
+        margin: 0;
+    }
+
+    #fenetre-panier p {
+        color: black;
+    }
+
+    #fermer-panier {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        background: transparent;
+        color: black;
+        border: none;
+        font-size: 28px;
+        padding: 0;
+        height: auto;
+        cursor: pointer;
+    }
+
+    #fenetre-panier #fermer-panier:hover {
+        background: transparent;
+    }
+
+    .ligne-article p {
+        margin: 8px 0;
+        font-size: 14px;
+    }
+
+    .retirer-article {
+        background-color: transparent;
+        color: black;
+        border: none;
+        padding: 0;
+        height: auto;
+        font-size: 13px;
+        text-decoration: underline;
+        cursor: pointer;
+    }
+
+    .retirer-article:hover{
+        background: transparent;
+        color: #d679a6;
+    }
 
 /* main */
 h1 {

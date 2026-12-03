@@ -36,12 +36,30 @@
 
     <main>   
         <div class="entete-boutique">   
-            <i class="fa-solid fa-cart-shopping panier"></i>
+            <div class="icone-panier">
+            <i class="fa-solid fa-cart-shopping panier" id="ouvrir-panier"></i>
+            <span id="nombre-articles">0</span>
+        </div>
+
+        <div id="fenetre-panier">
+
+            <button id="fermer-panier" aria-label="Fermer le panier">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <h2>Panier d'achat</h2>
+
+            <div id="contenu-panier"></div>
+
+            <p id="total-panier">Total : 0 $</p>
+
+        </div>
+
             <h1>BOUTIQUE</h1>
         </div> 
         <section class="albums">
             <h2>ALBUMS</h2>
-            <article class="azur-mimosa produit">
+            <article class="azur-mimosa produit album">
                 <div class="albums-visuel">
                     <h3>AZUR MIMOSA</h3> 
                     <img src="./img/album1.png" alt="Pochette de l'album Azur Mimosa">
@@ -61,7 +79,7 @@
                 </div>
             </article>
 
-            <article class="nobody-loves produit">
+            <article class="nobody-loves produit album">
 
                 <div class="albums-visuel">
                     <h3>NOBODY LOVES LIKE I DO</h3> 
@@ -85,7 +103,7 @@
 
         <section class="chandails">
             <h2>CHANDAILS</h2>
-            <article class="delazur-bleu produit">
+            <article class="delazur-bleu produit chandail">
                 <div class="chandails-visuel">
                     <h3>DELAZUR - BLEU</h3>
                     <p class="prix">20$</p>
@@ -114,7 +132,7 @@
                 </div>
             </article>
 
-            <article class="delazur-jaune produit">
+            <article class="delazur-jaune produit chandail">
                 <div class="chandails-visuel">
                     <h3>DELAZUR - JAUNE</h3>
                     <p class="prix">20$</p>
@@ -143,7 +161,7 @@
                 </div>
             </article>
 
-            <article class="delazur-rose produit">
+            <article class="delazur-rose produit chandail">
                 <div class="chandails-visuel">
                     <h3>DELAZUR - ROSE</h3>
                     <p class="prix">20$</p>
@@ -172,7 +190,7 @@
                 </div>
             </article>
 
-            <article class="delazur-simple produit">
+            <article class="delazur-simple produit chandail">
                 <div class="chandails-visuel">
                     <h3>DELAZUR - SIMPLE</h3>
                     <p class="prix">20$</p>
@@ -201,7 +219,7 @@
                 </div>
             </article>
 
-            <article class="delazur-nobody-loves produit">
+            <article class="delazur-nobody-loves produit chandail">
                 <div class="chandails-visuel">
                     <h3>NOBODY LOVES LIKE I DO</h3>
                     <p class="prix">20$</p>
