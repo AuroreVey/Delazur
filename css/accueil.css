@@ -88,12 +88,12 @@ td {
 th {
     text-align: left;
     font-weight: normal;
-    width: 48%;
+    width: 45%;
     padding-right: 20px;
 }
 
 td {
-    width: 53%;
+    width: 55%;
 }
 
 article {
@@ -125,7 +125,7 @@ article table {
 @media screen and (min-width: 800px) {
 
     /*FOND NOIR NAV + MAIN DESKTOP----------------------*/
-        body {
+    body {
         gap: 0;
     }
 
