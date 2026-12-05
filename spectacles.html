@@ -3,7 +3,6 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Delazur | Spectacles</title>
@@ -41,10 +40,10 @@
     </header>
 
     <main>
-        <section class="spectacles">
-            <h2>Spectacles</h2>
+        <section id="spectacles">
+            <h2 class="serif">Spectacles</h2>
 
-            <ul class="liste-spectacles">
+            <ul id="liste-spectacles">
                 <li class="spectacle-1">
                     <article class="spectacle">
                         <div>
@@ -195,9 +194,9 @@
                 S'abonner pour être au courant des dates ajoutées
             </button>
 
-        <div class="fond-modale" id="fond-modale">
-            <div class="fenetre-modale">
-                <button id="fermer-modale" class="fermer-modale"
+        <div id="fond-modale">
+            <div id="fenetre-modale">
+                <button id="fermer-modale"
                     type="button" aria-label="Fermer">×</button>
 
                 <div id="formulaire-contenu">
@@ -208,14 +207,14 @@
                         <label class="visuallyhidden" for="courriel">
                             Votre courriel
                         </label>
-                        <input id="courriel" type="text"
-                            placeholder="Entrez votre courriel ici">
+                        <input id="courriel" type="email"
+                            placeholder="Entrez votre courriel ici" required>
 
                         <button type="submit">Soumettre</button>
                     </form>
                 </div>
 
-                <div id="confirmation" class="confirmation">
+                <div id="confirmation">
                     <h2>S'abonner à l'infolettre</h2>
                     <p>Merci beaucoup pour votre inscription!</p>
                     <button id="fermer-confirmation" type="button">Fermer</button>
