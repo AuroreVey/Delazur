@@ -29,17 +29,16 @@ header > nav, main{
 }
 
 /*main*/
-.spectacles h2 {
+#spectacles h2 {
     margin: 50px 0 30px;
     color: #d477a4;
-    font-family: "Damion", cursive;
     font-size: 3.5rem;
     font-weight: 400;
     text-align: center;
     text-transform: uppercase;
 }
 
-.liste-spectacles {
+#liste-spectacles {
     display: grid;
     grid-template-columns: repeat(7, minmax(0, 1fr));
     gap: 15px;
@@ -144,7 +143,7 @@ header > nav, main{
 }
 
 /*modale*/
-.fond-modale {
+#fond-modale {
     display: none;
     position: fixed;
     top: 0;
@@ -157,7 +156,7 @@ header > nav, main{
     background-color: rgba(0, 0, 0, 0.85);
 }
 
-.fenetre-modale {
+#fenetre-modale {
     position: relative;
     width: 370px;
     max-width: 80%;
@@ -168,13 +167,13 @@ header > nav, main{
     text-align: center;
 }
 
-.fenetre-modale h2 {
+#fenetre-modale h2 {
     font-size: 1.2rem;
     font-weight: 800;
     text-transform: uppercase;
 }
 
-.fermer-modale {
+#fermer-modale {
     position: absolute;
     top: 10px;
     right: 12px;
@@ -185,7 +184,7 @@ header > nav, main{
     cursor: pointer;
 }
 
-.fenetre-modale input {
+#fenetre-modale input {
     box-sizing: border-box;
     width: 100%;
     margin: 15px 0;
@@ -196,12 +195,12 @@ header > nav, main{
     font-family: "Montserrat", sans-serif;
 }
 
-.fenetre-modale input:focus {
+#fenetre-modale input:focus {
     background-color: #d477a4;
 }
 
-.fenetre-modale form button,
-.confirmation button {
+#fenetre-modale form button,
+#confirmation button {
     padding: 12px 18px;
     border: none;
     background-color: white;
@@ -211,24 +210,24 @@ header > nav, main{
     cursor: pointer;
 }
 
-.confirmation {
+#confirmation {
     display: none;
 }
 
 /*breakpoint*/
 @media (max-width: 1200px) {
 
-    .spectacles h2 {
+    #spectacles h2 {
         font-size: 3rem;
         margin: 30px 0 20px;
         }
 
-    .liste-spectacles {
+    #liste-spectacles {
         grid-template-columns: 1fr;
         width: 80%;
         }
 
-    .liste-spectacles li {
+    #liste-spectacles li {
         grid-column: 1;
         grid-row: auto;
         }
@@ -257,7 +256,7 @@ header > nav, main{
         letter-spacing: 2px;
         }
 
-    .fenetre-modale {
+    #fenetre-modale {
         width: 85%;
         max-width: 450px;
         }
