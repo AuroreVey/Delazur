@@ -54,11 +54,12 @@ a[href="./boutique.html"] {
     color: white;
 }
 
-#nombre-articles {
+
+#nombre-articles-icone {
     display: none;
     position: absolute;
-    top: 68%;
-    right: -9px;
+    top: 20px;
+    right: -10px;
     background-color: #d679a6;
     color: black;
     border-radius: 50%;
@@ -73,26 +74,25 @@ a[href="./boutique.html"] {
 /* Fenêtre panier */
     #fenetre-panier {
         display: none;
-        position: fixed;
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
-        width: 90%;
-        max-width: 360px;
-        max-height: 80vh;
-        overflow-y: auto ;
+        position: absolute;
+        top: 0px;
+        right: -10px;
+        width: 90vw;
+        max-width: 280px;
+        max-height: 70vh;
+        overflow-y: auto;
         background-color: white;
         color: black;
-        padding: 30px;
+        padding: 16px 8px 16px 16px;
         z-index: 1000;
         box-sizing: border-box;
-        box-shadow: 0 0 20px rgba(0, 0, 0, 4);
-    }
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+}
 
     #fenetre-panier h2 {
         color: black;
-        font-size: 19px;
-        padding: 15px 0;
+        font-size: 15px;
+        padding: 10px 0;
         margin: 0;
     }
 
@@ -102,24 +102,41 @@ a[href="./boutique.html"] {
 
     #fermer-panier {
         position: absolute;
-        top: 10px;
-        right: 10px;
+        top: 0px;
+        right: 5px;
         background: transparent;
         color: black;
         border: none;
-        font-size: 28px;
+        font-size: 32px;
         padding: 0;
         height: auto;
         cursor: pointer;
     }
 
+    #fermer-panier i {
+    -webkit-text-stroke: 2px currentColor;
+}
+
+
     #fenetre-panier #fermer-panier:hover {
         background: transparent;
     }
 
+    .ligne-article {
+    display: grid;
+    grid-template-columns: 75px 50px auto;
+    align-items: center;
+    gap: 4px;
+    }
+
     .ligne-article p {
-        margin: 8px 0;
-        font-size: 14px;
+        margin: 3px 0;
+        font-size: 12px;
+    }
+
+    #contenu-panier hr {
+        width: 95%;
+        margin-left: 0;
     }
 
     .retirer-article {
@@ -128,15 +145,33 @@ a[href="./boutique.html"] {
         border: none;
         padding: 0;
         height: auto;
-        font-size: 13px;
+        font-size: 11px;
         text-decoration: underline;
         cursor: pointer;
+        white-space: nowrap;
     }
 
     .retirer-article:hover{
         background: transparent;
         color: #d679a6;
     }
+
+    #nombre-articles {
+    display: none;
+    position: absolute;
+    top: 24px;
+    right: 2px;
+    background-color: #d679a6;
+    color: black;
+    border-radius: 50%;
+    width: 14px;
+    height: 14px;
+    font-size: 10px;
+    font-weight: bold;
+    justify-content: center;
+    align-items: center;
+}
+
 
 /* main */
 h1 {

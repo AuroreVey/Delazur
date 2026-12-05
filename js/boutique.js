@@ -6,7 +6,7 @@ const ouvrirPanier = document.querySelector('#ouvrir-panier');
 const fenetrePanier = document.querySelector('#fenetre-panier');
 const fermerPanier = document.querySelector('#fermer-panier');
 const contenuPanier = document.querySelector('#contenu-panier');
-const totalPanier = document.querySelector('#total-panier');
+const nombreArticlesIcone = document.querySelector('#nombre-articles-icone');
 
 ouvrirPanier.addEventListener('click', function(){
     fenetrePanier.style.display = 'block';
@@ -28,7 +28,7 @@ function afficherPanier() {
         const element = document.createElement('div');
 
         element.innerHTML = `
-        <p><strong>${article.nom}</strong></p>
+        <p><strong>${article.nom.toLowerCase().replace(/\b\w/g, lettre => lettre.toUpperCase())}</strong></p>
 
         <div class="ligne-article">
             <p>${article.option}</p>
@@ -36,42 +36,34 @@ function afficherPanier() {
             <button class="retirer-article">Retirer du panier</button>
         </div>
 
-        <hr>
-    `;
+        ${index < panier.length - 1 ? '<hr>' : ''}
+        `;
 
         const boutonRetirer = element.querySelector('.retirer-article');
 
         boutonRetirer.addEventListener('click', function() {
-    panier.splice(index, 1);
+        panier.splice(index, 1);
 
-    afficherPanier();
+        afficherPanier();
 
-    actualiserPanier();
-    });
+        actualiserPanier();
+        });
 
         contenuPanier.appendChild(element);
     });
 }
 
-function calculerTotal() {
-    let total = 0;
-
-    panier.forEach(function(article) {
-        total = total + article.prix;
-    });
-
-    return total;
-}
 
 function actualiserPanier() {
     nombreArticles.textContent = panier.length;
-
-    totalPanier.textContent = `Total : ${calculerTotal()} $`;
+    nombreArticlesIcone.textContent = panier.length;
 
     if (panier.length === 0) {
         nombreArticles.style.display = "none";
+        nombreArticlesIcone.style.display = "none";
     } else {
         nombreArticles.style.display = "flex";
+        nombreArticlesIcone.style.display = "flex";
     }
 }
 
@@ -85,9 +77,15 @@ boutons.forEach(function(bouton){
         const produit = event.target.closest('.produit');
         const nom = produit.querySelector('h3');
         
-        const prix = parseFloat(
-        produit.querySelector('.prix').textContent.replace('$', '')
-        );
+        
+        let prix; 
+        
+        if (produit.classList.contains('chandail')) {
+        prix = parseFloat(produit.querySelector('.prix').textContent.replace('$', ''));
+        } else {
+            const format = event.target.closest('.cd, .vinyle');
+            prix = parseFloat(format.querySelector('.prix').textContent.replace('$', ''));
+        }
 
         let option;
 

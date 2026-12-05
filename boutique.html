@@ -35,28 +35,32 @@
     </header>
 
     <main>   
-        <div class="entete-boutique">   
-            <div class="icone-panier">
+
+        <div class="entete-boutique">
+
+        <div class="icone-panier">
             <i class="fa-solid fa-cart-shopping panier" id="ouvrir-panier"></i>
-            <span id="nombre-articles">0</span>
+
+            <span id="nombre-articles-icone">0</span>
+
+            <div id="fenetre-panier">
+
+                <button id="fermer-panier" aria-label="Fermer le panier">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+
+                <span id="nombre-articles">0</span>
+
+                <h2>Panier d'achat</h2>
+
+                <div id="contenu-panier"></div>
+
+            </div>
         </div>
 
-        <div id="fenetre-panier">
+    <h1>BOUTIQUE</h1>
 
-            <button id="fermer-panier" aria-label="Fermer le panier">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-
-            <h2>Panier d'achat</h2>
-
-            <div id="contenu-panier"></div>
-
-            <p id="total-panier">Total : 0 $</p>
-
-        </div>
-
-            <h1>BOUTIQUE</h1>
-        </div> 
+</div>
         <section class="albums">
             <h2>ALBUMS</h2>
             <article class="azur-mimosa produit album">
