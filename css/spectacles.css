@@ -92,7 +92,7 @@ header > nav, main{
 .spectacle h3 {
     margin: 0 0 5px;
     font-family: "Montserrat", sans-serif;
-    font-size: 1.5rem;
+    font-size: 2 rem;
     font-weight: 800;
 }
 
@@ -100,7 +100,7 @@ header > nav, main{
 .spectacle address {
     margin: 0 0 5px;
     font-family: "Montserrat", sans-serif;
-    font-size: 1rem;
+    font-size: 1.3rem;
     font-style: normal;
 }
 
@@ -110,7 +110,7 @@ header > nav, main{
     background-color: #d477a4;
     color: #111;
     font-family: "Montserrat", sans-serif;
-    font-size: 1rem;
+    font-size: 1.3rem;
     text-decoration: none;
     text-transform: uppercase;
 }
@@ -129,7 +129,7 @@ header > nav, main{
     padding: 20px;
     border: none;
     background-color: #f5c84d;
-    color: white;
+    color: rgb(0, 0, 0);
     font-family: "Montserrat", sans-serif;
     letter-spacing: 4px;
     text-transform: uppercase;
