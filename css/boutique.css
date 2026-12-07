@@ -49,6 +49,12 @@ a[href="./boutique.html"] {
     position: relative;
 }
 
+
+#ouvrir-panier:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
 .panier {
     font-size: 30px;
     color: white;
@@ -321,4 +327,6 @@ button {
 
 button:hover{
     background-color: white;
+    cursor: pointer;
+    transform: scale(1.1);
 }
