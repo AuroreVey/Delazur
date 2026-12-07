@@ -49,7 +49,8 @@ a[href="./boutique.html"] {
     position: relative;
 }
 
-.icone-panier :hover{
+
+#ouvrir-panier:hover {
     cursor: pointer;
     transform: scale(1.1);
 }
