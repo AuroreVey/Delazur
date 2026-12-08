@@ -34,71 +34,65 @@
     </header>
 
     <main>   
-
         <div class="entete-boutique">
-
-        <div class="icone-panier">
-            <i class="fa-solid fa-cart-shopping panier" id="ouvrir-panier"></i>
-
-            <span id="nombre-articles-icone">0</span>
-
-            <div id="fenetre-panier">
-
-                <button id="fermer-panier" aria-label="Fermer le panier">
-                    <i class="fa-solid fa-xmark"></i>
+            <div class="icone-panier">
+                <button type="button" id="ouvrir-panier" aria-label="Ouvrir le panier">
+                    <i class="fa-solid fa-cart-shopping panier" aria-hidden="true"></i>
                 </button>
-
-                <span id="nombre-articles">0</span>
-
-                <h2>Panier d'achat</h2>
-
-                <div id="contenu-panier"></div>
-
+                <span id="nombre-articles-icone">0</span>
+                <div id="fenetre-panier" role="dialog" aria-modal="true" aria-labelledby="titre-panier">
+                    <button type="button" id="fermer-panier" aria-label="Fermer le panier">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                    <span id="nombre-articles">0</span>
+                    <h2 id="titre-panier">Panier d'achat</h2>
+                    <div id="contenu-panier"></div>
+                </div>
             </div>
+            <h1>BOUTIQUE</h1>
         </div>
 
-    <h1>BOUTIQUE</h1>
-
-</div>
         <section class="albums">
             <h2>ALBUMS</h2>
+
             <article class="azur-mimosa produit album">
                 <div class="albums-visuel">
                     <h3>AZUR MIMOSA</h3> 
                     <img src="./img/album1.png" alt="Pochette de l'album Azur Mimosa">
-                </div>    
+                </div>   
+                
                 <div class="choix-albums"> 
                     <div class="cd">
                         <p>CD</p>
                         <p class="prix">20$</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter l'album Azur Mimosa en CD">AJOUTER</button>
                     </div>
 
                     <div class="vinyle">
                         <p>Vinyle</p>
                         <p class="prix">30$</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter l'album Azur Mimosa en vinyle">AJOUTER</button>
                     </div>
                 </div>
             </article>
 
             <article class="nobody-loves produit album">
-
                 <div class="albums-visuel">
                     <h3>NOBODY LOVES LIKE I DO</h3> 
-                    <img src="./img/album2.jpg" alt="Pochette de l'album nobody loves like I do">
+                    <img src="./img/album2.jpg" alt="Pochette de l'album Nobody Loves Like I Do">
                 </div>
+
                 <div class="choix-albums"> 
                     <div class="cd">
                         <p>CD</p>
                         <p class="prix">20$</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter Nobody Loves Like I Do en CD">AJOUTER</button>
                     </div>
 
                     <div class="vinyle">
                         <p>Vinyle</p>
                         <p class="prix">30$</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter Nobody Loves Like I Do en vinyle">AJOUTER</button>
                     </div>
                 </div>
             </article>
@@ -110,27 +104,27 @@
                 <div class="chandails-visuel">
                     <h3>DELAZUR - BLEU</h3>
                     <p class="prix">20$</p>
-                    <img src="./img/t-shirt2.png" alt="chandail delazur bleu">
+                    <img src="./img/t-shirt2.png" alt="Chandail Delazur bleu">
                 </div>
                 <div class="choix_grandeur"> 
                     <div class="small choix-produit">
                         <p>S</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur bleu, taille S">AJOUTER</button>
                     </div>
 
                     <div class="medium choix-produit">
                         <p>M</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur bleu, taille M">AJOUTER</button>
                     </div>
 
                     <div class="large choix-produit">
                         <p>L</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur bleu, taille L">AJOUTER</button>
                     </div>
 
                     <div class="x-large choix-produit">
                         <p>XL</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur bleu, taille XL">AJOUTER</button>
                     </div>
                 </div>
             </article>
@@ -139,27 +133,27 @@
                 <div class="chandails-visuel">
                     <h3>DELAZUR - JAUNE</h3>
                     <p class="prix">20$</p>
-                    <img src="./img/t-shirt3.png" alt="chandail delazur jaune">
+                    <img src="./img/t-shirt3.png" alt="Chandail Delazur jaune">
                 </div>
                 <div class="choix_grandeur"> 
                     <div class="small choix-produit">
                         <p>S</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur jaune, taille S">AJOUTER</button>
                     </div>
 
                     <div class="medium choix-produit">
                         <p>M</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur jaune, taille M">AJOUTER</button>
                     </div>
 
                     <div class="large choix-produit">
                         <p>L</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur jaune, taille L">AJOUTER</button>
                     </div>
 
                     <div class="x-large choix-produit">
                         <p>XL</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur jaune, taille XL">AJOUTER</button>
                     </div>
                 </div>
             </article>
@@ -168,27 +162,27 @@
                 <div class="chandails-visuel">
                     <h3>DELAZUR - ROSE</h3>
                     <p class="prix">20$</p>
-                    <img src="./img/t-shirt4.png" alt="chandail delazur rose">
+                    <img src="./img/t-shirt4.png" alt="Chandail Delazur rose">
                 </div>
                 <div class="choix_grandeur"> 
                     <div class="small choix-produit">
                         <p>S</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur rose, taille S">AJOUTER</button>
                     </div>
 
                     <div class="medium choix-produit">
                         <p>M</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur rose, taille M">AJOUTER</button>
                     </div>
 
                     <div class="large choix-produit">
                         <p>L</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur rose, taille L">AJOUTER</button>
                     </div>
 
                     <div class="x-large choix-produit">
                         <p>XL</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur rose, taille XL">AJOUTER</button>
                     </div>
                 </div>
             </article>
@@ -197,27 +191,27 @@
                 <div class="chandails-visuel">
                     <h3>DELAZUR - SIMPLE</h3>
                     <p class="prix">20$</p>
-                    <img src="./img/t-shirt5.png" alt="chandail delazur simple">
+                    <img src="./img/t-shirt5.png" alt="Chandail Delazur simple">
                 </div>
                 <div class="choix_grandeur"> 
                     <div class="small choix-produit">
                         <p>S</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur simple, taille S">AJOUTER</button>
                     </div>
 
                     <div class="medium choix-produit">
                         <p>M</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur simple, taille M">AJOUTER</button>
                     </div>
 
                     <div class="large choix-produit">
                         <p>L</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur simple, taille L">AJOUTER</button>
                     </div>
 
                     <div class="x-large choix-produit">
                         <p>XL</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur simple, taille XL">AJOUTER</button>
                     </div>
                 </div>
             </article>
@@ -226,27 +220,27 @@
                 <div class="chandails-visuel">
                     <h3>NOBODY LOVES LIKE I DO</h3>
                     <p class="prix">20$</p>
-                    <img src="./img/t-shirt1.jpg" alt="chandail delazur simple">
+                    <img src="./img/t-shirt1.jpg" alt="Chandail Delazure Nobody Loves Like I Do">
                 </div>
                 <div class="choix_grandeur"> 
                     <div class="small choix-produit">
                         <p>S</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur Nobody Loves Like I Do, taille S">AJOUTER</button>
                     </div>
 
                     <div class="medium choix-produit">
                         <p>M</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur Nobody Loves Like I Do, taille M">AJOUTER</button>
                     </div>
 
                     <div class="large choix-produit">
                         <p>L</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur Nobody Loves Like I Do, taille L">AJOUTER</button>
                     </div>
 
                     <div class="x-large choix-produit">
                         <p>XL</p>
-                        <button type="button">AJOUTER</button>
+                        <button type="button" aria-label="Ajouter le chandail Delazur Nobody Loves Like I Do, taille XL">AJOUTER</button>
                     </div>
                 </div>
             </article>

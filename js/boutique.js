@@ -1,5 +1,7 @@
+// PANIER D'ACHAT
 let panier = [];
 
+// SÉLECTION DES ÉLÉMENTS HTML
 const boutons = document.querySelectorAll('button');
 const nombreArticles = document.querySelector('#nombre-articles');
 const ouvrirPanier = document.querySelector('#ouvrir-panier');
@@ -8,6 +10,7 @@ const fermerPanier = document.querySelector('#fermer-panier');
 const contenuPanier = document.querySelector('#contenu-panier');
 const nombreArticlesIcone = document.querySelector('#nombre-articles-icone');
 
+// GÈRE L'OUVERTURE ET LA FERMETURE DE LA FENÊTRE DU PANIER.
 ouvrirPanier.addEventListener('click', function(){
     fenetrePanier.style.display = 'block';
 });
@@ -16,6 +19,8 @@ fermerPanier.addEventListener('click', function() {
     fenetrePanier.style.display = 'none';
 })
 
+// AFFICHAGE DU PANIER
+// Affiche les articles ajoutés au panier. 
 function afficherPanier() {
     contenuPanier.innerHTML = "";
 
@@ -24,9 +29,12 @@ function afficherPanier() {
     return;
     }
 
+    // Parcourt le tableau pour afficher chaque article.
     panier.forEach(function(article, index) {
         const element = document.createElement('div');
 
+         // Affiche le nom, l'option, le prix et le bouton de suppression. 
+        //  Voir en bas du fichier pour les explications sur cette section.
         element.innerHTML = `
         <p><strong>${article.nom.toLowerCase().replace(/\b\w/g, lettre => lettre.toUpperCase())}</strong></p>
 
@@ -35,17 +43,17 @@ function afficherPanier() {
             <p>${article.prix}$</p>
             <button class="retirer-article">Retirer du panier</button>
         </div>
-
+        
         ${index < panier.length - 1 ? '<hr>' : ''}
         `;
 
         const boutonRetirer = element.querySelector('.retirer-article');
 
         boutonRetirer.addEventListener('click', function() {
+        // Retire l'article sélectionné du tableau panier à partir de son index.
         panier.splice(index, 1);
 
         afficherPanier();
-
         actualiserPanier();
         });
 
@@ -53,7 +61,7 @@ function afficherPanier() {
     });
 }
 
-
+// MET À JOUR LE NOMBRE D'ARTICLES AFFICHÉ DANS LA FENÊTRE DU PANIER ET SUR L'ICÔNE.
 function actualiserPanier() {
     nombreArticles.textContent = panier.length;
     nombreArticlesIcone.textContent = panier.length;
@@ -67,6 +75,7 @@ function actualiserPanier() {
     }
 }
 
+// GÈRE L'AJOUT DES PRODUITS AU PANIER EN RÉCUPÉRANT LEUR NOM, LEUR PRIX ET L'OPTION SÉLECTIONNÉE.
 boutons.forEach(function(bouton){
     bouton.addEventListener('click', function(event){
         
@@ -105,10 +114,22 @@ boutons.forEach(function(bouton){
 
         panier.push(article);
         afficherPanier();
-
         actualiserPanier();
-
-        console.log(panier);
-
         });
 });
+
+
+
+/*EXPLICATIONS COMPLÉMENTAIRES – AFFICHAGE DU PANIER
+
+1. FORMATAGE DU NOM
+<p><strong>${article.nom.toLowerCase().replace(/\b\w/g, lettre => lettre.toUpperCase())}</strong></p>
+Met le nom du produit en minuscules, puis met la première lettre de chaque mot en majuscule pour uniformiser son affichage.
+
+2. STRUCTURE HTML DYNAMIQUE
+La structure HTML est générée en JavaScript avec innerHTML, puisque le contenu du panier varie selon les articles ajoutés par l'utilisateur. 
+Cela permet d'afficher automatiquement les informations propres à chaque article, sans devoir les inscrire individuellement dans le fichier HTML.
+
+3. LIGNE DE SÉPARATION
+${index < panier.length - 1 ? '<hr>' : ''}
+Ajoute une ligne horizontale entre les articles pour les séparer visuellement, sauf après le dernier article. */
