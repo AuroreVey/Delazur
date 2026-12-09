@@ -84,7 +84,7 @@ boutons.forEach(function(bouton){
         }
 
         const produit = event.target.closest('.produit');
-        const nom = produit.querySelector('h3');
+        const nom = produit.querySelector('h4');
         
         
         let prix; 
@@ -115,7 +115,19 @@ boutons.forEach(function(bouton){
         panier.push(article);
         afficherPanier();
         actualiserPanier();
-        });
+
+        // Retour visuel après l'ajout au panier
+        bouton.textContent = "✓ AJOUTÉ";
+        bouton.classList.add("ajoute");
+        bouton.disabled = true; //Désactive temporairement le bouton
+
+        // Rétablit l'apparence initiale après 1,5 seconde
+        setTimeout(function() {
+        bouton.textContent = "AJOUTER";
+        bouton.classList.remove("ajoute");
+        bouton.disabled = false;//Réactive le bouton
+        }, 1500);
+    });
 });
 
 

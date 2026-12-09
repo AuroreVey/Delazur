@@ -271,6 +271,19 @@ main>h2 {
 /*responsive*/
 @media screen and (max-width: 1199px) {
 
+        /*FOND HEADER + NAV - MOBILE*/
+    body > header > div {
+        margin: 0;
+    }
+
+    body > header > nav {
+        padding: 0;
+    }
+
+    header > nav, main {
+        background-color: rgba(0, 0, 0, 0.7);
+    }
+
     .formulaire-contact {
         width: 92%;
         padding: 25px;
