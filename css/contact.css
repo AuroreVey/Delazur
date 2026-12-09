@@ -1,0 +1,387 @@
+/*header*/
+a[href="./contact.html"] {
+    color: #d679a6;
+    border: none;
+}
+
+body {
+    gap: 0;
+}
+
+body>header,
+main {
+    grid-column: 1 / -1;
+}
+
+body>header>div {
+    margin: 3% 6%;
+}
+
+body>header>nav {
+    padding: 0 6%;
+}
+
+body>header>nav>ul {
+    margin-bottom: 0;
+}
+
+header>nav,
+main {
+    background-color: hsl(0, 0%, 0%);
+}
+
+/*main*/
+main>h2 {
+    margin: 50px 0 30px;
+    color: #d477a4;
+    font-family: "Damion", cursive;
+    font-size: 3.5rem;
+    font-weight: 400;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/*formulaire*/
+.formulaire-contact {
+    width: 86%;
+    margin: 0 auto 50px;
+    padding: 30px;
+    background-color: #f5c84d;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+}
+
+/*groupes de champs*/
+.formulaire-contact fieldset {
+    min-width: 0;
+    margin: 0 0 30px;
+    padding: 30px;
+    border: 1px solid #d477a4;
+}
+
+.formulaire-contact legend {
+    text-align: center;
+}
+
+/*informations générales*/
+.informations-generales {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 50px;
+}
+
+.informations-generales>div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.informations-generales>div:nth-of-type(3),
+.informations-generales>div:nth-of-type(6) {
+    grid-column: 1 / -1;
+}
+
+/*champs de saisie*/
+.informations-generales input {
+    width: 100%;
+    padding: 10px 0;
+    border: none;
+    border-bottom: 1px solid black;
+    background-color: transparent;
+    color: black;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.5rem;
+}
+
+/*adresse*/
+.formulaire-contact .adresse {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 25px;
+    background-color: #e5a083;
+}
+
+.formulaire-contact .adresse>div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.formulaire-contact .adresse input {
+    width: 100%;
+    padding: 10px 0;
+    border: none;
+    border-bottom: 1px solid black;
+    background-color: transparent;
+    color: black;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.5rem;
+}
+
+.formulaire-contact .adresse select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid black;
+    background-color: transparent;
+    color: black;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.5rem;
+}
+
+/*préférences*/
+.formulaire-contact .autre {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 35px 40px;
+}
+
+.formulaire-contact .autre>div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+}
+
+.formulaire-contact .autre>div>input {
+    width: 100%;
+    padding: 10px 0;
+    border: none;
+    border-bottom: 1px solid black;
+    background-color: transparent;
+    color: black;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.5rem;
+}
+
+/*couleur préférée*/
+.formulaire-contact #couleur {
+    width: 40px;
+    height: 30px;
+    padding: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+/*site web, note et date du spectacle*/
+.formulaire-contact .autre>div:nth-of-type(5),
+.formulaire-contact .autre>div:nth-of-type(6),
+.formulaire-contact .autre>div:nth-of-type(7) {
+    grid-column: span 2;
+}
+
+/*curseur de notation*/
+.formulaire-contact #note {
+    accent-color: #d477a4;
+    cursor: pointer;
+}
+
+/*activités*/
+.formulaire-contact .activites {
+    grid-column: span 2;
+}
+
+/*membre préféré*/
+.formulaire-contact .membre-prefere {
+    grid-column: 1 / -1;
+}
+
+/*mot de passe*/
+.formulaire-contact .autre>div:last-child {
+    grid-column: span 3;
+}
+
+/*activités*/
+.formulaire-contact .activites {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border: none;
+    padding: 15px 0;
+    margin: 0;
+}
+
+.formulaire-contact .activites legend {
+    text-align: left;
+}
+
+.formulaire-contact .activites>div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+}
+
+/*membre préféré*/
+.formulaire-contact .membre-prefere {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    padding: 25px 30px;
+    margin: 0;
+}
+
+.formulaire-contact .membre-prefere>div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+}
+
+/*cases à cocher et boutons radio*/
+.formulaire-contact input[type="checkbox"],
+.formulaire-contact input[type="radio"] {
+    width: auto;
+    margin: 0;
+    accent-color: #d477a4;
+    cursor: pointer;
+}
+
+/*boutons du formulaire*/
+.formulaire-contact input[type="reset"],
+.formulaire-contact input[type="submit"],
+.formulaire-contact button[type="reset"],
+.formulaire-contact button[type="submit"] {
+    width: 110px;
+    padding: 12px 15px;
+    border: 1px solid black;
+    background-color: transparent;
+    color: black;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+/*survol des boutons*/
+.formulaire-contact input[type="reset"]:hover,
+.formulaire-contact input[type="submit"]:hover,
+.formulaire-contact button[type="reset"]:hover,
+.formulaire-contact button[type="submit"]:hover {
+    background-color: #d477a4;
+}
+
+/*alignement des boutons*/
+.formulaire-contact .boutons-formulaire {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/*responsive*/
+@media screen and (max-width: 1199px) {
+
+        /*FOND HEADER + NAV - MOBILE*/
+    body > header > div {
+        margin: 0;
+    }
+
+    body > header > nav {
+        padding: 0;
+    }
+
+    header > nav, main {
+        background-color: rgba(0, 0, 0, 0.7);
+    }
+
+    .formulaire-contact {
+        width: 92%;
+        padding: 25px;
+    }
+
+    .formulaire-contact fieldset {
+        min-width: 0;
+        padding: 20px;
+    }
+
+    /*informations générales*/
+    .formulaire-contact .informations-generales {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .formulaire-contact .informations-generales>div {
+        grid-column: 1 / -1;
+    }
+
+    /*adresse*/
+    .formulaire-contact .adresse {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .formulaire-contact .adresse select {
+        width: 75%;
+    }
+
+    /*autres champs*/
+    .formulaire-contact .autre {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .formulaire-contact .autre>div,
+    .formulaire-contact .autre>fieldset {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .formulaire-contact .autre input:not([type="checkbox"]):not([type="radio"]):not([type="color"]) {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /*cases à cocher et boutons radio*/
+    .formulaire-contact .autre fieldset {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .formulaire-contact .autre fieldset>div {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+    }
+
+    /*boutons*/
+    .formulaire-contact .boutons-formulaire {
+        gap: 20px;
+    }
+}
+
+/* Position des cases à cocher */
+.formulaire-contact .autre input[type="checkbox"] {
+    order: 1;
+}
+
+/* Curseur de notation */
+.formulaire-contact input[type="range"] {
+    appearance: none;
+    width: 100%;
+    background: transparent;
+    border-bottom: 1px solid black;
+    padding-bottom: 15px;
+    cursor: pointer;
+}
+
+/* Barre du curseur */
+.formulaire-contact input[type="range"]::-webkit-slider-runnable-track {
+    background: #df7fa6;
+    height: 6px;
+    border-radius: 10px;
+}
+
+/* Bouton rond du curseur */
+.formulaire-contact input[type="range"]::-webkit-slider-thumb {
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    background: #f4c653;
+    border: 1px solid #df7fa6;
+    border-radius: 50%;
+    margin-top: -8px;
+}
