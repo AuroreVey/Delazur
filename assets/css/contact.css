@@ -258,6 +258,7 @@ main>h2 {
 .formulaire-contact button[type="reset"]:hover,
 .formulaire-contact button[type="submit"]:hover {
     background-color: #d477a4;
+    transform: scale(1.1);
 }
 
 /*alignement des boutons*/
