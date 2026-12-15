@@ -92,12 +92,12 @@ header > nav, main{
 .spectacle h3 {
     margin: 0 0 5px;
     font-family: "Montserrat", sans-serif;
-    font-size: 2rem;
+    font-size: 1.8rem;
     font-weight: 800;
 }
 
 .spectacle time,
-.spectacle address {
+.spectacle .ville {
     margin: 0 0 5px;
     font-family: "Montserrat", sans-serif;
     font-size: 1.3rem;
